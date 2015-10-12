@@ -9,7 +9,7 @@ Flex UI is hosted at maven central and can be added as dependency via maven:
     <dependency>
         <groupId>org.cdlflex</groupId>
         <artifactId>flex-ui-core</artifactId>
-        <version>0.2.0</version>
+        <version>0.6.0</version>
     </dependency>
 
 Jars
